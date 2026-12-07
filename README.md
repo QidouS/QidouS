@@ -21,7 +21,7 @@ Tout est pensé pour tenir à 200 joueurs sans que personne ne sente le serveur 
 
 **ArkanA TCG.** Le jeu de cartes à collectionner du serveur : boosters et vitrines en jeu, une application mobile Android et iOS, un site pour gérer le catalogue.
 
-**L'ERP du staff.** Tickets, kanban, RH et modération pour toute l'équipe : un bot Discord, un tableau de bord web, et un serveur MCP pour piloter le kanban depuis Claude.
+**L'ERP du staff.** Tickets, kanban, RH et modération pour toute l'équipe : un bot Discord et un tableau de bord web.
 
 **Studio Elixir.** Le montage des vidéos TikTok du serveur à partir de gabarits, avec Remotion, pour publier sans monteur.
 
